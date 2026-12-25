@@ -129,4 +129,5 @@ $('cp').onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText(txt)}
 const R=['rent','scenes','kitchen','price','visit','faq'],m=document.getElementById('top'),r=document.getElementById('rent');
 const go=()=>{const h=location.hash.slice(1),on=R.includes(h);r.hidden=!on;m.hidden=on;const e=!h||h==='top'||h==='rent'?null:document.getElementById(h);e?e.scrollIntoView():scrollTo(0,0)};
 addEventListener('hashchange',go);if(location.hash)go()}</script>
+<script src="videos.js" defer></script>
 </body></html>
