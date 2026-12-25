@@ -13,6 +13,7 @@
     const swap = () => { if (next.length) i.src = next.shift(); };
     i.onerror = swap; i.onload = () => { if (i.naturalWidth <= 120) swap(); };
     i.src = own[v.id] ? own[v.id] + '.jpg' : y + (short ? 'oardefault.jpg' : 'maxresdefault.jpg');
+    if (short && !own[v.id]) i.style.objectPosition = '50% 95%';
     b.textContent = v.title; a.append(i, b);
     if (!short) { const s = document.createElement('span'); s.textContent = [v.guest && '來賓' + (/^[A-Za-z]/.test(v.guest) ? ' ' : '') + v.guest, v.min + ' 分鐘'].filter(Boolean).join('，'); a.append(s); }
     return a;
